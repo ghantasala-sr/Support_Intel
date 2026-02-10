@@ -1,0 +1,12 @@
+version: 2
+
+sources:
+  - name: raw
+    database: SUPPORT_INTEL
+    schema: RAW
+    tables:
+      - name: tickets
+      - name: customers
+      - name: agents
+      - name: products
+      - name: sla_policies
